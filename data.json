@@ -1,0 +1,71 @@
+{
+  "edition": "2026-12-22",
+  "items": [
+    {
+      "date": "2026-12-21",
+      "tag": "辟谣",
+      "topic": "账号安全",
+      "title": "ChatGPT 警报代表违规吗？",
+      "summary": "OpenAI 说明，异地登录、用量突增或同时登录次数异常都可能触发提醒。单凭这条提醒，无法判定账号违规。",
+      "action": "先改用独立密码，开启双重验证，再退出所有设备。",
+      "en": "A ChatGPT activity alert alone does not prove a violation. OpenAI suggests changing your password, enabling two-factor authentication and signing out everywhere.",
+      "source": "OpenAI 帮助中心",
+      "url": "https://help.openai.com/en/articles/10471992-why-am-i-receiving-a-suspicious-activity-alert"
+    },
+    {
+      "date": "2026-12-21",
+      "tag": "已证实",
+      "topic": "手机防护",
+      "title": "旧 iPhone 还能防住恶意网页吗？",
+      "summary": "苹果确认，有人利用恶意网页攻击旧版 iOS。针对公告中的这批攻击，装好适用更新的设备已受保护。",
+      "action": "打开「设置 → 通用 → 软件更新」，安装这台手机能用的最新版本。",
+      "en": "Apple says up-to-date iPhones were protected from the web attacks in its notice. Check Settings → General → Software Update for the latest version your device supports.",
+      "source": "Apple 安全公告",
+      "url": "https://support.apple.com/en-us/126776"
+    },
+    {
+      "date": "2026-12-20",
+      "tag": "趋势",
+      "topic": "AI 搜索",
+      "title": "AI 查价时，可能先猜了个数",
+      "summary": "Dan Shapiro 报告，在同一道询价题的 1,075 次实验中，有 579 次把猜测写进了搜索词。这个比例只适用于这组实验。",
+      "action": "让 AI 先列原始搜索词和各家报价，最后再估价。",
+      "en": "Dan Shapiro found a guessed price in searches in 579 of 1,075 runs of one pricing task. Ask to see the queries and individual quotes before the estimate.",
+      "source": "Dan Shapiro 实验原文",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+    },
+    {
+      "date": "2026-12-20",
+      "tag": "辟谣",
+      "topic": "工具体验",
+      "title": "Codex 回退后变好，说明什么？",
+      "summary": "一位 Codex 用户说，回退版本后效果改善。但他也换了提示词和使用配置。这次对比无法单独证明版本导致质量变化。",
+      "action": "拿同一份材料和要求重试，每轮只改变一个条件。",
+      "en": "A Codex user reported better results after rolling back, but also changed the prompt and profile. The comparison cannot isolate the effect of the update.",
+      "source": "OpenAI 论坛用户原帖",
+      "url": "https://community.openai.com/t/astra-6-3-quality-drop-a-day-after-launch-and-new-guardrails/1431121"
+    },
+    {
+      "date": "2026-12-20",
+      "tag": "已证实",
+      "topic": "产品政策",
+      "title": "Claude 在什么情况下会切回旧模型？",
+      "summary": "Anthropic 宣布，从下一代 Opus 起，部分大语言模型预训练研究请求会被明确拦截。官方应用遇到这类拦截时会自动切回较早的模型。",
+      "action": "先看有没有拦截提示，单凭回答风格很难判断。",
+      "en": "Anthropic announced visible blocks on certain language model pretraining tasks starting with its next Opus. Its apps will fall back to an earlier model for those tasks.",
+      "source": "Anthropic 公告",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+      "date": "2026-12-18",
+      "tag": "已证实",
+      "topic": "求职安全",
+      "title": "面试官发来的测试题，先别急着运行",
+      "summary": "1Password 在事件复盘中说，一名开发者在个人电脑上运行了假招聘者发来的恶意面试题。公司称，部分账户记录被下载，未发现密码库数据被访问的证据。",
+      "action": "通过公司官网的招聘渠道核实邀请，再决定是否打开附件。",
+      "en": "1Password traced an incident to a fake job interview task. It reported downloads of some account records and found no evidence of vault access. Verify the recruiter independently.",
+      "source": "1Password 事件复盘",
+      "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
+    }
+  ]
+}

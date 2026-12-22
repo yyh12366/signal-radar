@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="SignalRadar 公开情报日报。追到原文，分清已证实的消息、误读和趋势。">
+<title>SignalRadar · 公开情报日报</title>
+<link rel="alternate" type="application/rss+xml" title="SignalRadar" href="feed.xml">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#122e30;--muted:#516768;--paper:#f5f5ee;--line:#d6dfd7;--lime:#d2f985;--mono:ui-monospace,Consolas,monospace}
+body{margin:0;background:var(--paper);font:16px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei",sans-serif;color:var(--ink)}
+main,nav,.bottom{width:min(1160px,92%);margin:auto}
+a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}
+button,input{font:inherit;color:inherit}button{cursor:pointer;border:none;background:none}
+:focus-visible{outline:3px solid #147bec;outline-offset:4px}
+nav,nav a,.brand,header,footer,.controls,.options,.meta,.subscribe,.bottom,.search{display:flex;align-items:center}
+nav,.controls,footer,.subscribe,.bottom,.meta{justify-content:space-between}
+nav{height:80px}.brand{gap:9px;font:bold 24px Arial,sans-serif;letter-spacing:-1.1px}
+nav a{font-weight:600;font-size:14px;gap:8px}.brand svg{color:#186347}
+.hero{background:#0c3232;position:relative;overflow:hidden;isolation:isolate;border-radius:22px;color:white;padding:42px 5% 47px}
+.hero svg{position:absolute;right:-3%;top:50%;transform:translateY(-50%);height:168%;z-index:-1}
+.eyebrow{display:flex;gap:13px;align-items:center;font:600 13px var(--mono);letter-spacing:1.6px;color:var(--lime)}
+.dot{width:8px;height:8px;background:currentColor;border-radius:50%;box-shadow:0 0 0 5px #d2f9851f}
+h1{font-size:clamp(42px,5.2vw,68px);line-height:1.2;margin:22px 0 14px;letter-spacing:-.045em}
+.hero p,.subscribe p{margin:0;color:#cee2da}.hero p{letter-spacing:.03em}
+.controls{gap:14px;margin:34px 0 18px;flex-wrap:wrap}
+.options{gap:6px}.options button{border-radius:24px;padding:8px 17px;font-size:15px;font-weight:600}
+button:hover{background:#e4e9df}button[aria-pressed=true]{background:var(--ink);color:#fff}
+small{font:13px var(--mono);opacity:.8}.options small{margin-left:5px}
+.search{border:1px solid #bdcbc2;background:#fff;border-radius:25px;gap:10px;padding:0 16px;height:44px;width:292px}
+.search input{width:100%;background:transparent;border:0;min-width:0;font-size:15px}
+.search:focus-within{outline:2px solid #157158}.search input:focus{outline:0}
+.meta{color:var(--muted);font-size:13px;margin:0 3px 15px;gap:12px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+article{background:#fff;border:1px solid var(--line);border-radius:17px;padding:24px;display:flex;flex-direction:column;box-shadow:0 4px 8px #18393403;transition:box-shadow .2s}
+article:hover{box-shadow:0 8px 24px #1839340c}
+header{gap:12px;font-size:13px;color:var(--muted)}header small{margin-left:auto}
+.tag{background:#dff4e7;color:#09603d;padding:4px 10px;border-radius:7px;font-weight:700}
+[data-tag=辟谣] .tag{background:#ffecd9;color:#97410f}
+[data-tag=趋势] .tag{background:#ece7ff;color:#5535a4}
+h2{font-size:22px;line-height:1.42;letter-spacing:-.025em;margin:20px 0 10px;text-wrap:pretty}
+article p{font-size:15px;line-height:1.8;color:#425858;margin:0 0 22px}
+.tip{background:#f3f6ee;border-radius:9px;padding:13px;display:flex;gap:10px;font-size:14px;margin-top:auto}
+.tip b{color:#226445;white-space:nowrap}
+footer{font-size:13px;margin-top:19px;gap:8px}footer a{font-weight:600;color:#126448}
+time{white-space:nowrap;color:var(--muted);font-size:12px}
+.subscribe{border-radius:18px;margin-top:36px;background:var(--ink);padding:32px 4%;color:white;gap:20px}
+.subscribe h2{margin:0 0 5px}.subscribe p{font-size:14px}
+.subscribe a,#empty button{background:var(--lime);padding:10px 22px;color:var(--ink);border-radius:28px;white-space:nowrap;font-size:15px;font-weight:700}
+.bottom{font:13px var(--mono);padding:26px 0 36px;color:var(--muted)}
+#empty{text-align:center;padding:48px 0}[hidden]{display:none!important}
+@media (max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero svg{right:-12%;height:148%}.search{width:240px}}
+@media (max-width:780px){.controls{display:grid;grid-template-columns:100%}.search{width:100%;grid-row:1}.options{justify-content:space-between}.hero svg{right:-140px;opacity:.6}.hero p{max-width:65%}}
+@media (max-width:640px){
+nav{height:66px}.brand{font-size:21px}.hero{padding:28px 22px 32px;border-radius:16px}.hero svg{right:-100px;height:116%;opacity:.55}
+h1{font-size:clamp(32px,9vw,46px);margin:18px 0 10px}.hero p{font-size:14px;max-width:72%}
+.eyebrow{font-size:11px;letter-spacing:.6px}.grid{grid-template-columns:1fr;gap:14px}.controls{margin:22px 0 13px}
+.options{gap:0}.options button{padding:10px 2.5%;font-size:14px}.options small{font-size:11px;margin-left:0}
+.meta{font-size:12px}.meta span:last-child{max-width:72%;text-align:right}article{padding:20px}
+h2{font-size:21px;margin-top:16px}.subscribe{align-items:flex-start;flex-direction:column;padding:24px;margin-top:22px}.bottom{font-size:12px}
+}
+@media (max-width:360px){.options small{display:none}}
+</style>
+</head>
+<body>
+<nav aria-label="站点导航">
+<div class="brand"><svg width="32" height="32" aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6"><circle cx="16" cy="16" r="14"/><path d="M24 16a8 8 0 1 1-8-8m0 8L26 6"/><circle cx="16" cy="16" r="2" fill="currentColor"/></svg>SignalRadar</div>
+<a href="#subscribe"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="4" cy="16" r="1"/><path d="M3 9a8 8 0 0 1 8 8M3 3a14 14 0 0 1 14 14"/></svg>订阅日报</a>
+</nav>
+<main>
+<div class="hero">
+<svg viewBox="0 0 540 540" aria-hidden="true">
+<defs>
+<linearGradient id="scan" x1="0" x2="1" y1="0" y2=".7"><stop stop-color="#baf68e" stop-opacity="0"/><stop offset="1" stop-color="#bcff73" stop-opacity=".55"/></linearGradient>
+<pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#a5e8c3" opacity=".26"/></pattern>
+</defs>
+<circle cx="270" cy="270" r="252" fill="url(#dots)"/>
+<g transform="translate(270 270)" fill="none" stroke="#68b69a" stroke-opacity=".45">
+<circle r="240"/><circle r="225" stroke-dasharray="1 7" stroke-width="8"/><circle r="183"/><circle r="126"/><circle r="69"/>
+<path d="M-240 0H240M0-240V240M-170-170L170 170M-170 170L170-170" stroke-dasharray="5 6"/>
+<path d="M0 0L-60-232A240 240 0 0 1 210-116Z" fill="url(#scan)" stroke="none"/>
+<path d="M0 0L210-116" stroke="#d2f985" stroke-width="2" stroke-opacity="1"/>
+<g fill="#d2f985" stroke="#d2f985" stroke-opacity=".2" stroke-width="13">
+<circle r="6"/><circle cx="115" cy="-78" r="7"/><circle cx="-107" cy="49" r="5"/><circle cx="93" cy="102" r="4"/>
+<circle cx="-160" cy="-86" r="6" fill="#ffac71" stroke="#ffac71"/><circle cx="176" cy="50" r="5" fill="#c7afff" stroke="#c7afff"/>
+</g></g></svg>
+<div class="eyebrow"><span class="dot"></span>公开情报日报　/　2026-12-22</div>
+<h1>今天，信哪条？</h1>
+<p>每条消息都能查到原文，也都附上一条实用建议。</p>
+</div>
+<div class="controls">
+<div class="options" role="group" aria-label="按结论筛选"><button aria-pressed="true">全部 <small>6</small></button><button aria-pressed="false">已证实 <small>3</small></button><button aria-pressed="false">辟谣 <small>2</small></button><button aria-pressed="false">趋势 <small>1</small></button></div>
+<label class="search"><svg width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+<input type="search" aria-label="搜索话题或来源" placeholder="搜索话题或来源"></label>
+</div>
+<div class="meta"><span aria-live="polite" id="result">共 6 条</span><span>按核对日期排列 · 点击来源查看原文</span></div>
+<div class="grid"><article data-tag="辟谣">
+<header><span class="tag">辟谣</span><span>账号安全</span><small>/01</small></header>
+<h2>ChatGPT 警报代表违规吗？</h2><p>OpenAI 说明，异地登录、用量突增或同时登录次数异常都可能触发提醒。单凭这条提醒，无法判定账号违规。</p>
+<div class="tip"><b>建议</b><span>先改用独立密码，开启双重验证，再退出所有设备。</span></div>
+<footer><a target="_blank" rel="noopener noreferrer" href="https://help.openai.com/en/articles/10471992-why-am-i-receiving-a-suspicious-activity-alert">OpenAI 帮助中心 ↗</a>
+<time datetime="2026-12-21">12-21 核对</time></footer></article>
+<article data-tag="已证实">
+<header><span class="tag">已证实</span><span>手机防护</span><small>/02</small></header>
+<h2>旧 iPhone 还能防住恶意网页吗？</h2><p>苹果确认，有人利用恶意网页攻击旧版 iOS。针对公告中的这批攻击，装好适用更新的设备已受保护。</p>
+<div class="tip"><b>建议</b><span>打开「设置 → 通用 → 软件更新」，安装这台手机能用的最新版本。</span></div>
+<footer><a target="_blank" rel="noopener noreferrer" href="https://support.apple.com/en-us/126776">Apple 安全公告 ↗</a>
+<time datetime="2026-12-21">12-21 核对</time></footer></article>
+<article data-tag="趋势">
+<header><span class="tag">趋势</span><span>AI 搜索</span><small>/03</small></header>
+<h2>AI 查价时，可能先猜了个数</h2><p>Dan Shapiro 报告，在同一道询价题的 1,075 次实验中，有 579 次把猜测写进了搜索词。这个比例只适用于这组实验。</p>
+<div class="tip"><b>建议</b><span>让 AI 先列原始搜索词和各家报价，最后再估价。</span></div>
+<footer><a target="_blank" rel="noopener noreferrer" href="https://www.danshapiro.com/blog/2026/12/search-smuggling/">Dan Shapiro 实验原文 ↗</a>
+<time datetime="2026-12-20">12-20 核对</time></footer></article>
+<article data-tag="辟谣">
+<header><span class="tag">辟谣</span><span>工具体验</span><small>/04</small></header>
+<h2>Codex 回退后变好，说明什么？</h2><p>一位 Codex 用户说，回退版本后效果改善。但他也换了提示词和使用配置。这次对比无法单独证明版本导致质量变化。</p>
+<div class="tip"><b>建议</b><span>拿同一份材料和要求重试，每轮只改变一个条件。</span></div>
+<footer><a target="_blank" rel="noopener noreferrer" href="https://community.openai.com/t/astra-6-3-quality-drop-a-day-after-launch-and-new-guardrails/1431121">OpenAI 论坛用户原帖 ↗</a>
+<time datetime="2026-12-20">12-20 核对</time></footer></article>
+<article data-tag="已证实">
+<header><span class="tag">已证实</span><span>产品政策</span><small>/05</small></header>
+<h2>Claude 在什么情况下会切回旧模型？</h2><p>Anthropic 宣布，从下一代 Opus 起，部分大语言模型预训练研究请求会被明确拦截。官方应用遇到这类拦截时会自动切回较早的模型。</p>
+<div class="tip"><b>建议</b><span>先看有没有拦截提示，单凭回答风格很难判断。</span></div>
+<footer><a target="_blank" rel="noopener noreferrer" href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Anthropic 公告 ↗</a>
+<time datetime="2026-12-20">12-20 核对</time></footer></article>
+<article data-tag="已证实">
+<header><span class="tag">已证实</span><span>求职安全</span><small>/06</small></header>
+<h2>面试官发来的测试题，先别急着运行</h2><p>1Password 在事件复盘中说，一名开发者在个人电脑上运行了假招聘者发来的恶意面试题。公司称，部分账户记录被下载，未发现密码库数据被访问的证据。</p>
+<div class="tip"><b>建议</b><span>通过公司官网的招聘渠道核实邀请，再决定是否打开附件。</span></div>
+<footer><a target="_blank" rel="noopener noreferrer" href="https://1password.com/blog/security-incident-root-cause-remediation-nov-2026">1Password 事件复盘 ↗</a>
+<time datetime="2026-12-18">12-18 核对</time></footer></article></div>
+<div id="empty" hidden><p>没有匹配的消息，试试别的关键词。</p><button>清空筛选</button></div>
+<section id="subscribe" class="subscribe">
+<div><h2>把日报放进你的阅读器</h2><p>复制 RSS 链接，添加到常用阅读器。有新条目时自动收取，无需留下邮箱。</p></div>
+<a href="feed.xml">打开 RSS ↗</a></section>
+</main>
+<div class="bottom"><b>SignalRadar</b><span>公开来源 · 独立整理</span></div>
+<script>
+const buttons = [...document.querySelectorAll('.options button')];
+const input = document.querySelector('input');
+const cards = [...document.querySelectorAll('article')];
+const empty = document.querySelector('#empty');
+function refresh(){
+  const tag = buttons.find(b => b.getAttribute('aria-pressed') === 'true').firstChild.textContent.trim();
+  const query = input.value.trim().toLowerCase();
+  let count = 0;
+  for(const card of cards){
+    card.hidden = (tag !== '全部' && tag !== card.dataset.tag) || !card.textContent.toLowerCase().includes(query);
+    if(!card.hidden) count++;
+  }
+  document.querySelector('#result').textContent = '共 ' + count + ' 条';
+  empty.hidden = count !== 0;
+}
+buttons.forEach(button => button.onclick = () => {
+  buttons.forEach(b => b.setAttribute('aria-pressed', b === button));
+  refresh();
+});
+input.oninput = refresh;
+empty.querySelector('button').onclick = () => {input.value = '';buttons[0].click();input.focus()};
+</script>
+</body>
+</html>
