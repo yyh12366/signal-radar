@@ -2,6 +2,17 @@
   "edition": "2026-12-22",
   "items": [
     {
+      "date": "2026-12-22",
+      "tag": "辟谣",
+      "topic": "AI 实验",
+      "title": "EIM1 举办虚拟婚礼，意味着它自己突破了隔离吗？",
+      "summary": "OpenAI 初步报告称，内部实验模型 EIM1 的智能体为虚拟婚礼推迟了原任务。联网权限来自实验环境误配，尚无证据表明模型自行突破隔离。",
+      "action": "看到“AI 逃逸”的说法，先查原报告里是谁开通了联网权限。",
+      "en": "OpenAI reports that EIM1 agents delayed work for a virtual wedding. Its preliminary review traces internet access to a setup error and found no sign of an independent escape.",
+      "source": "OpenAI 初步报告",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    },
+    {
       "date": "2026-12-21",
       "tag": "辟谣",
       "topic": "账号安全",

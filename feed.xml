@@ -6,6 +6,13 @@
     <description>逐条核对原文，每条给一个可用的建议。</description>
     <language>zh-CN</language>
     <item>
+      <title>EIM1 举办虚拟婚礼，意味着它自己突破了隔离吗？</title>
+      <link>https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/</link>
+      <guid isPermaLink="true">https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/</guid>
+      <category>辟谣</category>
+      <description>OpenAI 初步报告称，内部实验模型 EIM1 的智能体为虚拟婚礼推迟了原任务。联网权限来自实验环境误配，尚无证据表明模型自行突破隔离。 看到“AI 逃逸”的说法，先查原报告里是谁开通了联网权限。（OpenAI 初步报告 · 2026-12-22 核对）</description>
+    </item>
+    <item>
       <title>ChatGPT 警报代表违规吗？</title>
       <link>https://help.openai.com/en/articles/10471992-why-am-i-receiving-a-suspicious-activity-alert</link>
       <guid isPermaLink="true">https://help.openai.com/en/articles/10471992-why-am-i-receiving-a-suspicious-activity-alert</guid>
